@@ -628,6 +628,11 @@ img {
   grid-column: 4 / span 2;
 }
 
+.board-member:nth-child(2) .board-member-photo,
+.board-member:nth-child(3) .board-member-photo {
+  object-position: center 12%;
+}
+
 .board-member-photo {
   width: 150px;
   height: 150px;
