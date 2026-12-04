@@ -635,6 +635,7 @@ img {
   border: 1px solid #dce5d8;
   border-radius: 50%;
   object-fit: cover;
+  object-position: center 25%;
 }
 
 .board-member h3 {
