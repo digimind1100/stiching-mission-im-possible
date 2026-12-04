@@ -631,16 +631,10 @@ img {
 .board-member-photo {
   width: 150px;
   height: 150px;
-  display: grid;
-  place-items: center;
   margin: 0 auto 18px;
   border: 1px solid #dce5d8;
   border-radius: 50%;
-  background: #e7eedf;
-  color: var(--green);
-  font-size: 28px;
-  font-weight: 750;
-  letter-spacing: 0.02em;
+  object-fit: cover;
 }
 
 .board-member h3 {

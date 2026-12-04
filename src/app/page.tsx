@@ -52,11 +52,23 @@ const focusAreas = [
 ];
 
 const boardMembers = [
-  { name: "Maarten Kam", position: "Voorzitter", initials: "MK" },
-  { name: "Hanna Mitra Rambaran", position: "Secretaresse", initials: "HR" },
-  { name: "Sangeeta Kalicharan", position: "Penningmeester", initials: "SK" },
-  { name: "Octavio Pereira", position: "Bestuurslid", initials: "OP", image: "/images/octavio-pereira.jpeg" },
-  { name: "Safdar Zaidi", position: "Bestuurslid", initials: "SZ" },
+  { name: "Maarten Kam", position: "Voorzitter", image: "/images/maarten-kam.jpg" },
+  {
+    name: "Hanna Mitra Rambaran",
+    position: "Secretaresse",
+    image: "/images/hanna-mitra-rambaran.jpg",
+  },
+  {
+    name: "Sangeeta Kalicharan",
+    position: "Penningmeester",
+    image: "/images/sangeeta-kalicharan.jpg",
+  },
+  {
+    name: "Octavio Pereira",
+    position: "Bestuurslid",
+    image: "/images/octavio-pereira.jpg",
+  },
+  { name: "Safdar Zaidi", position: "Bestuurslid", image: "/images/safdar-zaidi.jpg" },
 ];
 
 export default function Home() {
@@ -246,13 +258,14 @@ export default function Home() {
             <div className="board-grid">
               {boardMembers.map((member) => (
                 <article className="board-member" key={member.name}>
-                  <div
+                  <Image
                     className="board-member-photo"
-                    role="img"
-                    aria-label={`Tijdelijke neutrale profielfoto van ${member.name}`}
-                  >
-                    <span aria-hidden="true">{member.initials}</span>
-                  </div>
+                    src={member.image}
+                    alt={`Profielfoto van ${member.name}`}
+                    width={150}
+                    height={150}
+                    sizes="(max-width: 560px) 138px, 150px"
+                  />
                   <h3>{member.name}</h3>
                   <p>{member.position}</p>
                 </article>
