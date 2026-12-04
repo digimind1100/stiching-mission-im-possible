@@ -581,6 +581,83 @@ img {
   line-height: 1.5;
 }
 
+.board-section {
+  padding-block: 48px 80px;
+  background: var(--cream);
+}
+
+.board-section .eyebrow {
+  margin-bottom: 12px;
+}
+
+.board-section h2 {
+  margin: 0;
+  color: var(--ink);
+  font-size: clamp(30px, 2.8vw, 38px);
+  font-weight: 750;
+  letter-spacing: -0.035em;
+  line-height: 1.16;
+}
+
+.board-subtitle {
+  margin: 12px 0 0;
+  color: #586760;
+  font-size: 15px;
+  line-height: 1.55;
+}
+
+.board-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  column-gap: 24px;
+  row-gap: 38px;
+  margin-top: 36px;
+}
+
+.board-member {
+  grid-column: span 2;
+  min-width: 0;
+  text-align: center;
+}
+
+.board-member:nth-child(4) {
+  grid-column: 2 / span 2;
+}
+
+.board-member:nth-child(5) {
+  grid-column: 4 / span 2;
+}
+
+.board-member-photo {
+  width: 150px;
+  height: 150px;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 18px;
+  border: 1px solid #dce5d8;
+  border-radius: 50%;
+  background: #e7eedf;
+  color: var(--green);
+  font-size: 28px;
+  font-weight: 750;
+  letter-spacing: 0.02em;
+}
+
+.board-member h3 {
+  margin: 0;
+  color: var(--ink);
+  font-size: 17px;
+  font-weight: 750;
+  line-height: 1.35;
+}
+
+.board-member > p {
+  margin: 7px 0 0;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
 .site-footer {
   background: var(--purple-deep);
   color: #eee7f0;
@@ -790,6 +867,23 @@ img {
   .donation-card {
     max-width: 600px;
   }
+
+  .board-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    column-gap: 20px;
+  }
+
+  .board-member {
+    grid-column: span 2;
+  }
+
+  .board-member:nth-child(4) {
+    grid-column: span 2;
+  }
+
+  .board-member:nth-child(5) {
+    grid-column: 2 / span 2;
+  }
 }
 
 @media (max-width: 560px) {
@@ -937,6 +1031,27 @@ img {
     grid-template-columns: 1fr;
     gap: 24px;
     margin-top: 28px;
+  }
+
+  .board-section {
+    padding-block: 42px 60px;
+  }
+
+  .board-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 30px;
+    margin-top: 28px;
+  }
+
+  .board-member,
+  .board-member:nth-child(4),
+  .board-member:nth-child(5) {
+    grid-column: 1;
+  }
+
+  .board-member-photo {
+    width: 138px;
+    height: 138px;
   }
 
   .footer-inner {

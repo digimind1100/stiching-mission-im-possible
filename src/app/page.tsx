@@ -51,6 +51,14 @@ const focusAreas = [
   { name: "Samenleving", description: "Sterke gemeenschappen" },
 ];
 
+const boardMembers = [
+  { name: "Maarten Kam", position: "Voorzitter", initials: "MK" },
+  { name: "Hanna Mitra Rambaran", position: "Secretaresse", initials: "HR" },
+  { name: "Sangeeta Kalicharan", position: "Penningmeester", initials: "SK" },
+  { name: "Octavio Pereira", position: "Bestuurslid", initials: "OP" },
+  { name: "Safdar Zaidi", position: "Bestuurslid", initials: "SZ" },
+];
+
 export default function Home() {
   return (
     <>
@@ -222,6 +230,31 @@ export default function Home() {
                     <h3>{area.name}</h3>
                     <p>{area.description}</p>
                   </div>
+                </article>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section className="board-section" aria-labelledby="board-title">
+          <div className="content-width">
+            <p className="eyebrow eyebrow-green">Ons bestuur</p>
+            <h2 id="board-title">Ons Bestuur</h2>
+            <p className="board-subtitle">
+              Maak kennis met de mensen achter Stichting Mission (im)Possible.
+            </p>
+            <div className="board-grid">
+              {boardMembers.map((member) => (
+                <article className="board-member" key={member.name}>
+                  <div
+                    className="board-member-photo"
+                    role="img"
+                    aria-label={`Tijdelijke neutrale profielfoto van ${member.name}`}
+                  >
+                    <span aria-hidden="true">{member.initials}</span>
+                  </div>
+                  <h3>{member.name}</h3>
+                  <p>{member.position}</p>
                 </article>
               ))}
             </div>
