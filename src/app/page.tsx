@@ -55,7 +55,7 @@ const boardMembers = [
   { name: "Maarten Kam", position: "Voorzitter", initials: "MK" },
   { name: "Hanna Mitra Rambaran", position: "Secretaresse", initials: "HR" },
   { name: "Sangeeta Kalicharan", position: "Penningmeester", initials: "SK" },
-  { name: "Octavio Pereira", position: "Bestuurslid", initials: "OP" },
+  { name: "Octavio Pereira", position: "Bestuurslid", initials: "OP", image: "/images/octavio-pereira.jpeg" },
   { name: "Safdar Zaidi", position: "Bestuurslid", initials: "SZ" },
 ];
 
