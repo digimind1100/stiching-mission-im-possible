@@ -84,7 +84,7 @@ export default function Home() {
 
       <header className="site-header">
         <div className="header-inner">
-          <a className="brand" href="#main" aria-label="Stiching Mission im Possible, home">
+          <a className="brand" href="#main" aria-label="Stichting Mission im Possible, home">
             <Image
               className="brand-logo"
               src="/images/logo.png"
@@ -93,7 +93,7 @@ export default function Home() {
               height={204}
               priority
             />
-            <span className="brand-name">Stiching Mission im Possible</span>
+            <span className="brand-name">Stichting Mission im Possible</span>
           </a>
 
           <nav className="desktop-nav" aria-label="Hoofdnavigatie">
@@ -208,12 +208,12 @@ export default function Home() {
             <div className="donation-copy">
               <h2>Uw betrokkenheid maakt verschil.</h2>
               <p>
-                Steun Stiching Mission im Possible en draag bij aan onze
+                Steun Stichting Mission im Possible en draag bij aan onze
                 activiteiten op het gebied van gezondheid, onderwijs, natuur en
                 gemeenschapsontwikkeling.
               </p>
               <a className="button button-pink" href="#donation">
-                Doneer aan onze stiching
+                Doneer aan onze stichting
               </a>
             </div>
 
@@ -278,7 +278,7 @@ export default function Home() {
       <footer className="site-footer">
         <div className="footer-inner content-width">
           <a className="footer-brand" href="#main">
-            Stiching Mission im Possible
+            Stichting Mission im Possible
           </a>
           <p>Gezondheid · Onderwijs · Natuur · Samenleving</p>
           <a href="#main">Terug naar boven ↑</a>

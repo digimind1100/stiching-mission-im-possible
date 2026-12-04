@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Stiching Mission im Possible | Samen maken we het verschil",
+  title: "Stichting Mission im Possible | Samen maken we het verschil",
   description:
     "Met betrokkenheid en daadkracht zetten we ons in voor gezondheid, onderwijs, natuur en gemeenschapsontwikkeling.",
 };
