@@ -1,4 +1,6 @@
 import Image from "next/image";
+import Link from "next/link";
+import { boardMembers } from "@/lib/board-members";
 
 const navigation = [
   { href: "#over-ons", label: "Over ons" },
@@ -49,26 +51,6 @@ const focusAreas = [
   { name: "Onderwijs", description: "Kansen om te leren" },
   { name: "Natuur", description: "Groene leefomgeving" },
   { name: "Samenleving", description: "Sterke gemeenschappen" },
-];
-
-const boardMembers = [
-  { name: "Maarten Kam", position: "Voorzitter", image: "/images/maarten-kam.jpg" },
-  {
-    name: "Hanna Mitra Rambaran",
-    position: "Secretaris",
-    image: "/images/hanna-mitra-rambaran.jpg",
-  },
-  {
-    name: "Sangeeta Kalicharan",
-    position: "Penningmeester",
-    image: "/images/sangeeta-kalicharan.jpg",
-  },
-  {
-    name: "Octavio Pereira",
-    position: "Bestuurslid",
-    image: "/images/octavio-pereira.jpg",
-  },
-  { name: "Safdar Zaidi", position: "Bestuurslid", image: "/images/safdar-zaidi.jpg" },
 ];
 
 export default function Home() {
@@ -248,7 +230,7 @@ export default function Home() {
           </div>
         </section>
 
-        <section className="board-section" aria-labelledby="board-title">
+        <section className="board-section" id="ons-bestuur" aria-labelledby="board-title">
           <div className="content-width">
             <p className="eyebrow eyebrow-green">Ons bestuur</p>
             <h2 id="board-title">Ons Bestuur</h2>
@@ -257,7 +239,12 @@ export default function Home() {
             </p>
             <div className="board-grid">
               {boardMembers.map((member) => (
-                <article className="board-member" key={member.name}>
+                <Link
+                  className="board-member"
+                  href={`/bestuur/${member.slug}`}
+                  key={member.slug}
+                  aria-label={`Lees de introductie van ${member.name}, ${member.position}`}
+                >
                   <Image
                     className="board-member-photo"
                     src={member.image}
@@ -268,7 +255,10 @@ export default function Home() {
                   />
                   <h3>{member.name}</h3>
                   <p>{member.position}</p>
-                </article>
+                  <span className="board-member-link" aria-hidden="true">
+                    Bekijk profiel <span>→</span>
+                  </span>
+                </Link>
               ))}
             </div>
           </div>
