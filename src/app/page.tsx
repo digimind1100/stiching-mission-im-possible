@@ -55,7 +55,7 @@ const boardMembers = [
   { name: "Maarten Kam", position: "Voorzitter", image: "/images/maarten-kam.jpg" },
   {
     name: "Hanna Mitra Rambaran",
-    position: "Secretaresse",
+    position: "Secretaris",
     image: "/images/hanna-mitra-rambaran.jpg",
   },
   {
