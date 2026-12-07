@@ -47,7 +47,7 @@ export default async function BoardMemberPage({ params }: MemberPageProps) {
               </p>
             </div>
             <Image
-              className="member-profile-photo"
+              className={`member-profile-photo member-profile-photo-${member.slug}`}
               src={member.image}
               alt={`Profielfoto van ${member.name}`}
               width={480}

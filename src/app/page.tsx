@@ -263,6 +263,33 @@ export default function Home() {
             </div>
           </div>
         </section>
+
+        <section className="mission-vision-section" aria-labelledby="mission-vision-title">
+          <div className="content-width">
+            <p className="eyebrow eyebrow-green">Waar we voor staan</p>
+            <h2 id="mission-vision-title">Missie &amp; Visie</h2>
+            <div className="mission-vision-grid">
+              <article className="mission-vision-card mission-card">
+                <h3>Missie</h3>
+                <p>
+                  Op lokaal niveau bewustwording vergroten van sociale misstanden en initiatieven ondersteunen die bijdragen aan het opheffen van deze misstanden.
+                </p>
+              </article>
+              <article className="mission-vision-card vision-card">
+                <h3>Visie</h3>
+                <p>
+                  In de wereld is veel leed. Groot(schalig) leed en klein(schalig) leed. Stichting Mission (im)Possible, zelf bescheiden in omvang en middelen, richt zich op kleinschaligheid:
+                </p>
+                <p>
+                  Daar waar lokale initiatieven vragen om ondersteuning (persoonlijk of financieel) zet onze stichting zich in voor realisatie van zulke initiatieven d.m.v. informatie verspreiden en subsidies aan te vragen.
+                </p>
+                <p>
+                  De initiatieven komen vaak uit het persoonlijke netwerk van de bestuursleden. Deze kleinschalige benadering staat garant voor een optimale inzet van mensen en middelen.
+                </p>
+              </article>
+            </div>
+          </div>
+        </section>
       </main>
 
       <footer className="site-footer">

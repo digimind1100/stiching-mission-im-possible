@@ -687,6 +687,62 @@ img {
   line-height: 1.5;
 }
 
+.mission-vision-section {
+  padding-block: 48px 80px;
+  background: #fff;
+}
+
+.mission-vision-section .eyebrow {
+  margin-bottom: 12px;
+}
+
+.mission-vision-section h2 {
+  margin: 0;
+  color: var(--ink);
+  font-size: clamp(30px, 2.8vw, 38px);
+  font-weight: 750;
+  letter-spacing: -0.035em;
+  line-height: 1.16;
+}
+
+.mission-vision-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  margin-top: 30px;
+}
+
+.mission-vision-card {
+  min-width: 0;
+  padding: 26px 28px;
+  border: 1px solid #e7e5d9;
+  border-top: 4px solid var(--purple);
+  background: var(--cream);
+}
+
+.vision-card {
+  border-top-color: var(--pink);
+}
+
+.mission-vision-card h3 {
+  margin: 0 0 14px;
+  color: var(--green);
+  font-size: 17px;
+  font-weight: 750;
+  line-height: 1.35;
+}
+
+.mission-vision-card p {
+  margin: 0;
+  color: #586760;
+  font-size: 15px;
+  line-height: 1.75;
+}
+
+.mission-vision-card p + p {
+  margin-top: 15px;
+}
+
 .member-profile-hero {
   position: relative;
   overflow: hidden;
@@ -768,6 +824,10 @@ img {
   object-fit: cover;
   object-position: center 25%;
   box-shadow: 0 18px 44px rgb(24 13 35 / 25%);
+}
+
+.member-profile-photo-hanna-mitra-rambaran {
+  object-position: center 8%;
 }
 
 .member-introduction-section {
@@ -1214,6 +1274,10 @@ img {
     padding-block: 42px 60px;
   }
 
+  .mission-vision-section {
+    padding-block: 42px 60px;
+  }
+
   .board-grid {
     grid-template-columns: minmax(0, 1fr);
     gap: 30px;
@@ -1229,6 +1293,16 @@ img {
   .board-member-photo {
     width: 138px;
     height: 138px;
+  }
+
+  .mission-vision-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+    margin-top: 24px;
+  }
+
+  .mission-vision-card {
+    padding: 22px 20px;
   }
 
   .member-profile-hero {
