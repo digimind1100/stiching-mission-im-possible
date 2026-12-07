@@ -717,7 +717,17 @@ img {
   padding: 26px 28px;
   border: 1px solid #e7e5d9;
   border-top: 4px solid var(--purple);
-  background: var(--cream);
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 10px 30px rgb(31 48 40 / 4%);
+  transition:
+    transform 180ms ease,
+    box-shadow 180ms ease;
+}
+
+.mission-vision-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 16px 36px rgb(31 48 40 / 9%);
 }
 
 .vision-card {
